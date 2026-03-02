@@ -1,0 +1,32 @@
+1001;Jholby;Samame Segura;Lince;972017585;72736641
+1002;Rafael Anderson;Ponte Gaitán;Callao;918273645;80328931
+1003;Ronald;Jaime Duran;Lima;924577885;75416895
+1004;Vicente;Rodriguez Pereda;Lima;963852741;54875612
+1005;Aldair;Gonzalez;Lima;999965882;89456981
+1006;Angel;Jaime;Lima;923965888;77789652
+1007;Carlos;Huamán Torres;San Miguel;987654321;71234598
+1008;María Fernanda;Rojas Quispe;Surco;956741238;84561237
+1009;Luis Alberto;Paredes Soto;Comas;934561278;69874521
+1010;Ana Lucía;Vargas Medina;Miraflores;912348765;78945612
+1011;José Miguel;Salazar Núñez;Ate;998877665;63459872
+1012;Paola Andrea;Cárdenas León;La Molina;965432178;74569821
+1013;Bruno;Ramírez Castillo;San Borja;976543210;81234567
+1014;Daniela;Flores Chávez;Los Olivos;933221144;90123456
+1015;Kevin;Mendoza Ríos;Villa El Salvador;944556677;56789123
+1016;Luciana;Peña Aguilar;Magdalena;988776655;45678912
+1017;Jorge Luis;Navarro Campos;Breña;987321654;67891234
+1018;Fiorella;Torres Alvarado;Jesús María;956123789;78912345
+1019;Miguel Ángel;Cruz Huertas;San Juan de Lurigancho;945678321;81293456
+1020;Valeria;Castillo Ramos;Barranco;912456789;93456781
+1021;Andrés;Morales Pacheco;Chorrillos;978654123;74561289
+1022;Camila;Herrera Salinas;Pueblo Libre;964321789;68974512
+1023;Sebastián;Ríos Delgado;Surquillo;989123456;82345671
+1024;Natalia;Quinteros Mejía;Independencia;951753852;91234578
+1025;Diego Alejandro;Vega Córdova;Santa Anita;963147258;73456891
+1026;Renata;Silva Palomino;San Martín de Porres;987951357;85671234
+1027;Fernando;López Arce;Rímac;932165498;69123487
+1028;Andrea;Montalvo Espinoza;Cercado de Lima;975468123;82314956
+1029;Rodrigo;Espíritu Santos;Villa María del Triunfo;941258963;74569813
+1030;Melissa;Guzmán Pino;San Isidro;969357148;83456129
+1031;Cristian;Poma Yupanqui;El Agustino;955741236;67894521
+1032;Rosa Elena;Huerta Cabrera;La Victoria;988123654;79123468

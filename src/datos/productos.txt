@@ -1,0 +1,46 @@
+2001;Tablet Galaxy;1349.9;71;30;200
+2002;Laptop Lenovo;2490.9;13;15;30
+2003;Parlante Sony;229.9;30;30;120
+2004;Mouse Gamer;89.9;92;45;240
+2005;MousePad;20.9;56;50;400
+2006;Geforce RTX 4090;3890.9;45;30;80
+2007;Geforce RTX 4080;3490.9;32;40;100
+2008;Teclado Lenovo;149.9;14;30;75
+2009;Ryzen 5 5600;790.9;21;35;75
+2010;Intel Core i9;3279.9;56;24;56
+2011;Laptop;3500.0;70;20;70
+2012;Monitor LG 24 pulgadas;899.9;40;20;90
+2013;Monitor Samsung Curvo;1299.9;28;15;60
+2014;Disco SSD Kingston 1TB;459.9;65;30;150
+2015;Disco HDD Seagate 2TB;389.9;72;40;180
+2016;Memoria RAM DDR4 16GB;299.9;90;50;200
+2017;Memoria RAM DDR5 32GB;699.9;45;25;100
+2018;Impresora HP Ink Tank;849.9;22;10;50
+2019;Audífonos Gamer HyperX;349.9;55;30;120
+2020;Webcam Logitech HD;279.9;48;25;100
+2021;Router TP-Link AX3000;499.9;35;20;80
+2022;Fuente Poder Corsair 750W;569.9;33;20;70
+2023;Placa Madre ASUS B550;749.9;27;15;60
+2024;Case Gamer RGB;399.9;42;25;90
+2025;Cooler CPU CoolerMaster;189.9;60;35;140
+2026;Laptop ASUS TUF Gaming;4299.9;18;10;40
+2027;Tablet Xiaomi Pad 6;1599.9;34;20;90
+2028;Laptop HP Pavilion;2899.9;26;15;50
+2029;Smartphone Samsung S23;3299.9;41;25;85
+2030;Smartphone Xiaomi Redmi Note 13;1199.9;58;40;150
+2031;Smartwatch Huawei GT 4;899.9;47;30;110
+2032;Teclado Mecánico Redragon;249.9;64;45;180
+2033;Mouse Inalámbrico Logitech;179.9;73;50;220
+2034;Monitor ASUS 27 pulgadas;1499.9;24;15;55
+2035;Silla Gamer Cougar;1099.9;19;10;40
+2036;Disco SSD NVMe Samsung 2TB;899.9;38;25;95
+2037;UPS APC 1500VA;1299.9;21;12;45
+2038;Cámara de Seguridad Ezviz;299.9;67;40;160
+2039;Microfono Blue Yeti;699.9;29;18;70
+2040;Laptop Dell Inspiron;3199.9;23;14;48
+2041;Tablet Lenovo Tab P11;999.9;36;22;85
+2042;Proyector Epson Full HD;2799.9;16;10;30
+2043;Router ASUS Gaming AX6000;1499.9;20;12;50
+2044;Audífonos Sony WH-1000XM5;1399.9;27;18;65
+2045;Impresora Brother Láser;1199.9;18;12;40
+2046;Mini PC Intel NUC;2399.9;14;8;25
